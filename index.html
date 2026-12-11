@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Forensics Study Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>⚡ StudyTrack</h2>
+    <p class="small">KLNCE · R2024</p>
+
+    <a href="#dashboard">▦ Dashboard</a>
+    <a href="#tasks">☑ Study Plan</a>
+    <a href="#progress">▤ Progress</a>
+    
+    <div class="sidebar-bottom">
+        <p>24SC602</p>
+        <small>Cyber Forensics</small>
+    </div>
+</div>
+
+<main>
+    <header>
+        <div>
+            <h1>Cyber Forensics</h1>
+            <p>15-Day Learning Challenge · 2 Hours Daily</p>
+        </div>
+        <div class="profile">MK</div>
+    </header>
+
+    <section id="dashboard">
+        <div class="welcome">
+            <h2>Welcome Back! 👋</h2>
+            <p>Every day you study brings you closer to your O Grade.</p>
+        </div>
+
+        <div class="stats">
+            <div class="card">
+                <p>Completed Days</p>
+                <h2 id="completed">0/15</h2>
+            </div>
+            <div class="card">
+                <p>Overall Progress</p>
+                <h2 id="percentage">0%</h2>
+            </div>
+            <div class="card">
+                <p>Study Hours</p>
+                <h2 id="hours">0/30</h2>
+            </div>
+            <div class="card">
+                <p>Remaining Days</p>
+                <h2 id="remaining">15</h2>
+            </div>
+        </div>
+
+        <div class="card progress-card" id="progress">
+            <h3>Overall Study Progress</h3>
+            <div class="progress-bg">
+                <div id="mainBar" class="progress-fill"></div>
+            </div>
+            <p id="progressText">0% completed</p>
+        </div>
+    </section>
+
+    <section id="tasks">
+        <h2>📚 Your 15-Day Study Plan</h2>
+        <p class="muted">Complete each day's 2-hour study session.</p>
+
+        <div id="taskList"></div>
+    </section>
+
+    <section class="card">
+        <h2>🏆 Achievements</h2>
+        <div class="achievements">
+            <div id="firstBadge" class="achievement">🌱<p>First Day</p></div>
+            <div id="fiveBadge" class="achievement">🔥<p>5 Days</p></div>
+            <div id="tenBadge" class="achievement">⭐<p>10 Days</p></div>
+            <div id="allBadge" class="achievement">🏆<p>Champion</p></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Made for KLNCE · Cyber Forensics R2024</p>
+    </footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
